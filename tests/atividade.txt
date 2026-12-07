@@ -1,0 +1,18 @@
+Teste 1 -> Foi encontrado um erro no momento do preenchimento da senha, onde constava a “secret_sause” com S, ao invés de “secret_sauce”, a correta.
+sugestão de melhoria -> deve-se trocar o preenchimento do "secret_sause" para o "secret_sauce", ajustando o fill (preenchimento do campo)
+
+Teste 2 -> Foi encontrado um erro no momento da busca do texto “products”, mas foi encontrado “produtos”, dando erro em seguida
+sugestão de melhoria -> deve-se mudar o elemento de busca no código de "produtos" para "products"
+
+Teste 3 -> O erro foi encontrado no momento da contagem dos itens, onde o teste encontra 6, mas o teste visa encontrar 5
+sugestão de melhoria -> o teste 3 precisa encontrar a quantidade correta de itens, logo deve-se alterar o toHaveCount(5)(contabilização de itens) para o toHaveCount(6).
+
+Teste 4 -> O erro foi encontrado durante a execução do quarto teste, onde deveria encontrar "Sorry, this user has been locked out." , mas o teste foi escrito para buscar "This user has been locked out."
+sugestão de melhoria -> para a melhoria, a correção deve mudar o toHavetext("This user has been locked out.") para o correto toHavetext ("Sorry, this user has been locked out.")
+
+Teste 5 -> O quinto teste busca o texto através do toHaveText a palavra "Password", onde deveria ter o "Username"
+sugestão de melhoria -> Para a correção, deve-se alterar a toHaveText ("Password is required") para o toHaveText("Username is required"), pois é o campo problemático
+
+Teste 6 -> Neste teste, o elemento buscado é o [data-test="erro"], não sendo um elemento válido pois o correto seria [data-test="error"]
+sugestão de melhoria -> Para encontrar o elemento correto, deve-se, através do DevTools, buscar o nome do elemento HTML correto, sendo o [data-test="error"]
+
