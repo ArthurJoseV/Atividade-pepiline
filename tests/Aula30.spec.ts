@@ -119,7 +119,8 @@ test('14 - abrir os detalhes de um produto', async ({ page }) => {
   await page.locator('[data-test="inventory-item-name"]').filter({ hasText: 'Sauce Labs Backpack' }).click();
   // Corrigi a URL esperada porque o link da mochila abre /inventory-item.html?id=4 e eu procurava 'produto'.
   await expect(page).toHaveURL('/inventory-item.html?id=4');
-  await expect(page.locator('[data-test="inventory-item-name"]')).toHaveText('Sauce Labs Backpack');
+  // Espero que apareça só a mochila porque os seis nomes da vitrine ainda podem estar na tela durante a navegação.
+  await expect(page.locator('[data-test="inventory-item-name"]')).toHaveText(['Sauce Labs Backpack']);
 });
 
 test('15 - carrinho mostra o produto adicionado', async ({ page }) => {
